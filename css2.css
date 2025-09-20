@@ -1,0 +1,32 @@
+*{
+  text-align: center;
+}
+
+#mainTopic{
+  color: blue;
+}
+h1,h3,h5{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+div button{
+  background-color: purple;
+  color: azure;
+}
+.p1{
+  color: white;
+  background-color: cornflowerblue;
+}
+button:hover{
+  color: rgb(0, 0, 255);
+  background-color: yellow;
+  
+}
+h1::first-letter{
+  color:red;
+}
+#yes:checked + label{
+  color: green;
+}
+.p1:nth-of-type(2n+1){
+  color:yellow;
+}
